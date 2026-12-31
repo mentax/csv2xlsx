@@ -1,8 +1,6 @@
 module github.com/mentax/csv2xlsx
 
-go 1.24
-
-toolchain go1.24.1
+go 1.25.0
 
 require (
 	codeberg.org/tealeg/xlsx/v4 v4.1.2
@@ -24,5 +22,5 @@ require (
 	github.com/shabbyrobe/xmlwriter v0.0.0-20230525083848-85336ec334fa // indirect
 	github.com/xrash/smetrics v0.0.0-20250705151800-55b8f293f342 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
